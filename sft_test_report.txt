@@ -1,0 +1,13 @@
+Q1: What three specific desiderata do the authors propose for the effective evaluation of vision-language models?
+
+Base Model Answer: The main challenges that arise when evaluating vision-language models include the need to address the limitations of current 
+evaluation practices, which often focus on a narrow set of tasks and
+
+Fine-Tuned Model Answer: The authors propose three specific desiderata: (1) Evaluation must be fine-grained and comprehensive, covering a wide range of capabilities. (2) Evaluation must be task-oriented and focus on real-world scenarios. (3) Evaluation must be reliable and reproducible, with clear methodology and results.>
+
+
+Q2: How did the authors of the deep learning study evaluate their model's performance?
+
+Base Model Answer: The accuracy metric measures the proportion of correct predictions made by the model. It is calculated by dividing the number of correct predictions by the total number of predictions.<|system
+
+Fine-Tuned Model Answer: The authors evaluated their model's performance using the "F1 score," which is a standard metric used to measure the model's ability to correctly identify the presence or absence of a specific condition. They also conducted a detailed analysis of the model's predictions to understand the factors that influence its decisions. Additionally, the authors compared the performance of their model to a standard rule-based model.>
