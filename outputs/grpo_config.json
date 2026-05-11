@@ -1,0 +1,15 @@
+{
+  "output_dir": "/Users/scottlai/Documents/inferenceAI/Homework7-Submission/outputs/grpo_run",
+  "num_generations": 4,
+  "max_prompt_length": 256,
+  "max_completion_length": 256,
+  "learning_rate": 1e-06,
+  "max_steps": 50,
+  "beta": 0.04,
+  "logging_steps": 5,
+  "save_strategy": "no",
+  "report_to": "none",
+  "use_vllm": false,
+  "bf16": false,
+  "fp16": false
+}

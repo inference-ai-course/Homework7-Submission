@@ -1,0 +1,53 @@
+# ── Core (inherited from HW5/HW6) ────────────────────────────────────────────
+jupyter>=1.0.0
+ipykernel>=6.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.0.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+scikit-learn>=1.4.0
+tqdm>=4.66.0
+pandas>=2.0.0
+
+# ── Claude API (Path A / C) ──────────────────────────────────────────────────
+anthropic>=0.40.0
+
+# ── Ollama (Path B / C) ──────────────────────────────────────────────────────
+ollama>=0.1.0
+
+# ── PDF / tokenization ───────────────────────────────────────────────────────
+pypdf>=4.0.0
+tiktoken>=0.7.0
+sentencepiece>=0.2.0
+
+# ── HuggingFace stack: HW7 NEW core (TRL v1.0+) ──────────────────────────────
+transformers>=4.46.0
+peft>=0.14.0
+trl>=0.16.0          # 2026 v1.0+: stable DPO/Reward/GRPO/RLOO + experimental KTO/ORPO
+datasets>=3.0.0
+accelerate>=1.0.0
+
+# ── Apple-Silicon optional MLX path ──────────────────────────────────────────
+mlx-lm>=0.20.0 ; platform_system == "Darwin" and platform_machine == "arm64"
+
+# ── QLoRA / 4-bit for Linux+CUDA boxes (skip on Mac) ─────────────────────────
+bitsandbytes>=0.44.0 ; platform_system == "Linux"
+
+# ── HW7 NEW: Gradio annotation UI ────────────────────────────────────────────
+gradio>=4.0.0
+
+# ── Visualization extras ─────────────────────────────────────────────────────
+seaborn>=0.13.0
+
+# ── Optional cross-judge / OpenAI for safety eval ────────────────────────────
+openai>=1.40.0
+
+# ── Carryover from HW4/5 (skill_wrapper integration) ─────────────────────────
+sentence-transformers>=3.0.0
+faiss-cpu>=1.8.0
+
+# ── Bonus tools (Linux+CUDA only) ────────────────────────────────────────────
+# trl[vllm]            # for vLLM-accelerated GRPO sampling
+# unsloth              # 2x faster DPO/SFT, Linux+CUDA only
+# autoawq              # 4-bit AWQ quantization for inference after alignment
